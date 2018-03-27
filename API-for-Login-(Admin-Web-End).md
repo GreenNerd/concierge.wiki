@@ -10,7 +10,7 @@
 ```JSON
 #success:
 {
-    "state":"success",
+    "state":"success"
 }
 
 #成功则发送短信到手机
@@ -55,7 +55,7 @@
 ```JSON
 #success:
 {
-    "state":"success",
+    "state":"success"
 }
 
 ```
