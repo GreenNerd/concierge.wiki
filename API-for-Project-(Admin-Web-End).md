@@ -71,11 +71,9 @@
 }
 ```
 
-## 修改预约项目
+## 修改页面，获得原始信息
 
 * GET /projects?tel=''&toekn=''&project_id=1
-
-* 获得预约项目原来的信息
 
 * return:
 
@@ -102,9 +100,9 @@
 }
 ```
 
-* PUT /projects?tel=''&toekn=''&project_id=1
+## 提交更改信息
 
-* 提交更改信息
+* PUT /projects?tel=''&toekn=''&project_id=1
 
 * form post:
 
