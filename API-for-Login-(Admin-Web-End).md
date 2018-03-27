@@ -6,13 +6,22 @@
 * GET /login?tel=''
 
 * return:
-```
+
+```JSON
+#success:
 {
-    state:'success'\'fail'
-    reason:'成功了就为空'
+    "state":"success",
 }
 
 #成功则发送短信到手机
+```
+
+```JSON
+#fail:
+{
+    "state":"fail",
+    "reason":"str"
+}
 ```
 
 ## 验证短信是否正确： 
@@ -21,19 +30,20 @@
 
 * return:
 
-```
+```JSON
 #success:
 {
-    state:'success',
-    token:str
+    "state":"success",
+    "token":"32位str"
 }
-```
 
 ```
+
+```JSON
 #fail:
 {
-    state:'fail',
-    reason:str
+    "state":"fail",
+    "reason":"str"
 }
 ```
 
@@ -42,9 +52,18 @@
 * GET /logout?tel=''&token=''
 
 * return:
-```
+```JSON
+#success:
 {
-    state:'success'\'fail'
-    reason:'成功了就为空'
+    "state":"success",
+}
+
+```
+
+```JSON
+#fail:
+{
+    "state":"fail",
+    "reason":"str"
 }
 ```
