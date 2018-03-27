@@ -7,7 +7,7 @@
 {
     "name": "项目名称",
     "des": "项目详情",
-    "image": "(可选)封面图片（二进制文件",
+    "image": "(可选)封面图片(二进制文件)",
     "default_image":"(可选)封面图片(相对路径orUrl)",
     "address":"详细地址",
     "latitude": "经度(float)",
