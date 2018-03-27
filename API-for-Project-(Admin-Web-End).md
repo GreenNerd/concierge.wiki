@@ -49,6 +49,8 @@
 
 * GET /projects?tel=''&token=''(&page=1)
 
+* TODO: 搜索字段
+
 * return:
 
 ```JSON
@@ -89,7 +91,7 @@
     "address":"详细地址",
     "latitude":"经度(float)",
     "longitude":"纬度(float)",
-    "time_state": "未经处理的时间表JSON(详见__创建预约项目__)",
+    "time_state": "未经处理的时间表JSON(详见**创建预约项目**)",
     "check_mode":"auto or manual",
 }
 ```
@@ -117,7 +119,7 @@
     "address":"详细地址",
     "latitude": "经度(float)",
     "longitude":"纬度(float)",
-    "time_state":"未经处理的时间表JSON(详见下)",
+    "time_state":"未经处理的时间表JSON(详见**创建预约项目**)",
     "check_mode":"auto or manual",
 }
 ```
