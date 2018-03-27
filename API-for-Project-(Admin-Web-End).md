@@ -45,7 +45,6 @@
     "reason":"str"
 }
 ```
-
 ## 预约项目列表
 
 * GET /projects?tel=''&token=''(&page=1)
@@ -71,11 +70,12 @@
     "reason":"str"
 }
 ```
-* 之后会增加更多搜索方面的字段
 
-## 修改页面，获得原始信息
+## 修改预约项目
 
-* GET /projects?tel=''&toekn=''&project_id=1
+* GET /projects/:id?tel=''&toekn=''
+
+* 获得预约项目原来的信息
 
 * return:
 
@@ -89,7 +89,7 @@
     "address":"详细地址",
     "latitude":"经度(float)",
     "longitude":"纬度(float)",
-    "time_state": "未经处理的时间表JSON(详见**创建预约项目**)",
+    "time_state": "未经处理的时间表JSON(详见__创建预约项目__)",
     "check_mode":"auto or manual",
 }
 ```
@@ -102,9 +102,9 @@
 }
 ```
 
-## 提交更改信息
+* PUT /projects/:id?tel=''&toekn=''
 
-* PUT /projects?tel=''&toekn=''&project_id=1
+* 提交更改信息
 
 * form post:
 
@@ -117,7 +117,7 @@
     "address":"详细地址",
     "latitude": "经度(float)",
     "longitude":"纬度(float)",
-    "time_state":"未经处理的时间表JSON(详见**创建预约项目**)",
+    "time_state":"未经处理的时间表JSON(详见下)",
     "check_mode":"auto or manual",
 }
 ```
