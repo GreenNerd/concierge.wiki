@@ -73,7 +73,7 @@
 
 ## 修改预约项目
 
-* GET /project?tel=''&toekn=''&project_id=1
+* GET /projects?tel=''&toekn=''&project_id=1
 
 * 获得预约项目原来的信息
 
@@ -102,7 +102,7 @@
 }
 ```
 
-* UPDATE /project?tel=''&toekn=''&project_id=1
+* PUT /projects?tel=''&toekn=''&project_id=1
 
 * 提交更改信息
 
