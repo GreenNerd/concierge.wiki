@@ -25,7 +25,7 @@
         {"time": "14:00-16:00", "limit": 10, "weekday": ["Holiday"]}
     ],
     "special":[
-        {"Date":"2018-04-03","state": "open" , "time_table":[{"time":"9:00-10:30","limit": 100},{"time":"11:30-13:00",limit: 200}]},
+        {"Date":"2018-04-03","state": "open" , "time_table":[{"time":"9:00-10:30","limit": 100},{"time":"11:30-13:00","limit": 200}]},
         {"Date":"2018-05-01","state": "close" }
     ]
 }
