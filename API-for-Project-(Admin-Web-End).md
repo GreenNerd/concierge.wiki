@@ -1,7 +1,15 @@
-# 预约项目接口
+# 预约项目接口 V0.2
+
+V0.2
+
+根据token与rest更新，通过http status code传输请求回馈
+
+并且一律通过header传输token，不再使用变量验明身份
+
+------------
 
 ## 创建预约项目 
-* POST /projects?tel=''&token=''
+* POST /projects
 * post form:
 ```JSON
 {
@@ -33,21 +41,27 @@
 * return:
 ```JSON
 #success:
-{
-    "state":"success"
-}
+
+#http status code: 201
+
+#body:空
 ```
 
 ```JSON
+
 #fail:
+
+#http status code: 403
+
 {
-    "state":"fail",
-    "reason":"str"
+    "error":"error"
 }
+
 ```
+
 ## 预约项目列表
 
-* GET /projects?tel=''&token=''(&page=1)
+* GET /projects?page=1
 
 * TODO: 搜索字段
 
@@ -55,8 +69,10 @@
 
 ```JSON
 #success:
+
+#http status code: 200
+
 {
-    "state": "success",
     "count": "2(总预约数量 num类型)",
     "projects": [
         {"id":111,"name":"标题","image":"图片url","state":"open"},
@@ -66,16 +82,20 @@
 ```
 
 ```JSON
+
 #fail:
+
+#http status code: 403
+
 {
-    "state":"fail",
-    "reason":"str"
+    "error":"error"
 }
+
 ```
 
 ## 修改预约项目
 
-* GET /projects/:id?tel=''&toekn=''
+* GET /projects/:id
 
 * 获得预约项目原来的信息
 
@@ -83,6 +103,8 @@
 
 ```JSON
 #success:
+
+#http status code: 200
 {
     "state":"success",
     "name": "项目名称",
@@ -97,14 +119,18 @@
 ```
 
 ```JSON
+
 #fail:
+
+#http status code: 403
+
 {
-    "state":"fail",
-    "reason":"str"
+    "error":"error"
 }
+
 ```
 
-* PUT /projects/:id?tel=''&toekn=''
+* PUT /projects/:id
 
 * 提交更改信息
 
@@ -126,16 +152,21 @@
 * return:
 ```JSON
 #success:
-{
-    "state":"success"
-}
+
+#http status code: 201
+
+#body:空
 ```
 
 ```JSON
+
 #fail:
+
+#http status code: 403
+
 {
-    "state":"fail",
-    "reason":"str"
+    "error":"error"
 }
+
 ```
 
