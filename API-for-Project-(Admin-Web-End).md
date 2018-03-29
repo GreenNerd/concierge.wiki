@@ -8,9 +8,23 @@ V0.2
 
 ------------
 
-## 创建预约项目 
-* POST /projects
-* post form:
+**创建预约项目** 
+-----------
+
+* **URL**
+
+    /projects
+
+* **Method**
+
+    `POST`
+
+* **URL Params**
+
+    None
+
+* **Data Params**
+
 ```JSON
 {
     "name": "项目名称",
@@ -24,8 +38,10 @@ V0.2
     "check_mode":"auto or manual",
 }
 ```
-* time_state(未经处理):
+
 ```JSON
+#time_state(未经处理):
+
 {
     "normal":[
         {"time": "09:00-10:00", "limit": 10, "weekday": ["Sat","Sun"]},
@@ -38,40 +54,50 @@ V0.2
     ]
 }
 ```
-* return:
+
+* **Success Response:**
+
+  * **Code:** 201 <br/>
+    **Content:** None
+
+* **Error Response:**
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
+
+
+**预约项目列表**
+-------------------
+
+
+* **URL**
+
+    /projects
+
+* **Method**
+
+    `GET`
+
+* **URL Params**
+
+    **OPTIONAL:**
+
+    `page=[integer]`
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 200 <br/>
+    **Content:** 
 ```JSON
-#success:
-
-#http status code: 201
-
-#body:空
-```
-
-```JSON
-
-#fail:
-
-#http status code: 403
-
-{
-    "error":"error"
-}
-
-```
-
-## 预约项目列表
-
-* GET /projects?page=1
-
-* TODO: 搜索字段
-
-* return:
-
-```JSON
-#success:
-
-#http status code: 200
-
 {
     "count": "2(总预约数量 num类型)",
     "projects": [
@@ -81,30 +107,42 @@ V0.2
 }
 ```
 
+* **Error Response:**
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
+
+**获得预约项目**
+--------------
+
+* **URL**
+
+    /projects/:id
+
+* **Method:**
+
+  `GET`
+
+*  **URL Params**
+
+   **Required:**
+ 
+   `id=[integer]`
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** 
 ```JSON
-
-#fail:
-
-#http status code: 403
-
-{
-    "error":"error"
-}
-
-```
-
-## 修改预约项目
-
-* GET /projects/:id
-
-* 获得预约项目原来的信息
-
-* return:
-
-```JSON
-#success:
-
-#http status code: 200
 {
     "state":"success",
     "name": "项目名称",
@@ -118,23 +156,34 @@ V0.2
 }
 ```
 
-```JSON
+* **Error Response:**
 
-#fail:
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
 
-#http status code: 403
+  OR
 
-{
-    "error":"error"
-}
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
 
-```
+**修改预约项目**
+--------------
 
-* PUT /projects/:id
+* **URL**
 
-* 提交更改信息
+    /projects/:id
 
-* form post:
+* **Method:**
+
+  `PUT`
+
+*  **URL Params**
+
+   **Required:**
+ 
+   `id=[integer]`
+
+* **Data Params**
 
 ```JSON
 {
@@ -149,24 +198,18 @@ V0.2
     "check_mode":"auto or manual",
 }
 ```
-* return:
-```JSON
-#success:
 
-#http status code: 201
+* **Success Response:**
 
-#body:空
-```
+  * **Code:** 201 <br/>
+    **Content:** None
 
-```JSON
+* **Error Response:**
 
-#fail:
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
 
-#http status code: 403
+  OR
 
-{
-    "error":"error"
-}
-
-```
-
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
