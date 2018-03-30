@@ -33,7 +33,7 @@ V0.2
     "default_image":"(可选)封面图片(相对路径orUrl)",
     "address":"详细地址",
     "latitude": "经度(float)",
-    "longitude":"纬度(float)",
+    "longtitude":"纬度(float)",
     "time_state":"未经处理的时间表JSON(详见下)",
     "check_mode":"auto or manual",
 }
@@ -150,7 +150,7 @@ V0.2
     "image": "项目图片url",
     "address":"详细地址",
     "latitude":"经度(float)",
-    "longitude":"纬度(float)",
+    "longtitude":"纬度(float)",
     "time_state": "未经处理的时间表JSON(详见创建预约项目)",
     "check_mode":"auto or manual",
 }
@@ -193,7 +193,7 @@ V0.2
     "default_image":"(可选)封面图片(相对路径orUrl)",
     "address":"详细地址",
     "latitude": "经度(float)",
-    "longitude":"纬度(float)",
+    "longtitude":"纬度(float)",
     "time_state":"未经处理的时间表JSON(详见创建预约项目)",
     "check_mode":"auto or manual",
 }
