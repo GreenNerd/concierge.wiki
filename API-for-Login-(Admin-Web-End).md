@@ -15,7 +15,7 @@ V0.3改动：
 
 * **URL**
 
-    /get_SMS
+    /tel
 
 * **Method**
 
@@ -46,7 +46,7 @@ V0.3改动：
 
 * **URL**
 
-    /get_token
+    /sms
 
 * **Method**
 
