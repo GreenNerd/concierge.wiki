@@ -15,7 +15,7 @@ V0.3改动：
 
 * **URL**
 
-    /tel
+    /telephone
 
 * **Method**
 
