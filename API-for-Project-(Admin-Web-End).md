@@ -67,6 +67,11 @@ V0.2
 
   OR
 
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Too Quick" }`
+
+  OR
+
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "No Permission" }`
 
@@ -208,6 +213,11 @@ V0.2
 
   * **Code:** 403 Forbidden <br />
     **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "Too Quick" }`
 
   OR
 
