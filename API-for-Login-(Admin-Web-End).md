@@ -15,11 +15,11 @@ V0.3改动：
 
 * **URL**
 
-    /login
+    /get_SMS
 
 * **Method**
 
-    `GET`
+    `POST`
 
 * **URL Params**
 
@@ -46,11 +46,11 @@ V0.3改动：
 
 * **URL**
 
-    /login
+    /get_token
 
 * **Method**
 
-    `GET`
+    `POST`
 
 * **URL Params**
 
