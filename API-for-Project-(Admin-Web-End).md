@@ -223,3 +223,29 @@ V0.2
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "No Permission" }`
+
+
+**获取默认封面列表**
+-------------------
+
+* **URL**
+
+    /covers
+
+* **Method:**
+
+  `GET`
+
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 200 <br/>
+    **Content:** `{ images : ["/static/images/img1.ipg"] }`
+
