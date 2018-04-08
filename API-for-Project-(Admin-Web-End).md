@@ -28,7 +28,7 @@ V0.2
 ```JSON
 {
     "name": "项目名称",
-    "des": "项目详情",
+    "description": "项目详情",
     "image": "(可选)封面图片(二进制文件)",
     "default_image":"(可选)封面图片(相对路径orUrl)",
     "address":"详细地址",
@@ -151,7 +151,7 @@ V0.2
 {
     "state":"success",
     "name": "项目名称",
-    "des": "项目详情",
+    "description": "项目详情",
     "image": "项目图片url",
     "address":"详细地址",
     "latitude":"经度(float)",
@@ -193,7 +193,7 @@ V0.2
 ```JSON
 {
     "name": "项目名称",
-    "des": "项目详情",
+    "description": "项目详情",
     "image": "(可选)封面图片（二进制文件)",
     "default_image":"(可选)封面图片(相对路径orUrl)",
     "address":"详细地址",
