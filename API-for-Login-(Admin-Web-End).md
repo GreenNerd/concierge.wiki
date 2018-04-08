@@ -15,7 +15,7 @@ V0.3改动：
 
 * **URL**
 
-    /telephone
+    /code
 
 * **Method**
 
@@ -46,7 +46,7 @@ V0.3改动：
 
 * **URL**
 
-    /sms
+    /login
 
 * **Method**
 
