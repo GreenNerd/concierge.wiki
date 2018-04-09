@@ -253,7 +253,7 @@ V0.3
 
 * **Data Params**
 
-    `{ image: "图片文件"}`
+    `{ image: "图片文件" }`
 
 * **Success Response:**
 
