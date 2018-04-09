@@ -1,6 +1,6 @@
-# 预约项目接口 V0.2
+# 预约项目接口 V0.3
 
-V0.2
+V0.3
 
 根据token与rest更新，通过http status code传输请求回馈
 
@@ -29,8 +29,7 @@ V0.2
 {
     "name": "项目名称",
     "description": "项目详情",
-    "image": "(可选)封面图片(二进制文件)",
-    "default_image":"(可选)封面图片(相对路径orUrl)",
+    "image": "图片相对路径",
     "address":"详细地址",
     "latitude": "经度(float)",
     "longtitude":"纬度(float)",
@@ -62,13 +61,8 @@ V0.2
 
 * **Error Response:**
 
-  * **Code:** 403 Forbidden <br />
+  * **Code:** 422 Forbidden <br />
     **Content:** `{ error : "Invalid Params" }`
-
-  OR
-
-  * **Code:** 403 Forbidden <br />
-    **Content:** `{ error : "Too Quick" }`
 
   OR
 
@@ -114,7 +108,7 @@ V0.2
 
 * **Error Response:**
 
-  * **Code:** 403 Forbidden <br />
+  * **Code:** 422 Forbidden <br />
     **Content:** `{ error : "Invalid Params" }`
 
   OR
@@ -149,10 +143,9 @@ V0.2
     **Content:** 
 ```JSON
 {
-    "state":"success",
     "name": "项目名称",
     "description": "项目详情",
-    "image": "项目图片url",
+    "image": "图片相对路径",
     "address":"详细地址",
     "latitude":"经度(float)",
     "longtitude":"纬度(float)",
@@ -163,7 +156,7 @@ V0.2
 
 * **Error Response:**
 
-  * **Code:** 403 Forbidden <br />
+  * **Code:** 422 Forbidden <br />
     **Content:** `{ error : "Invalid Params" }`
 
   OR
@@ -194,8 +187,7 @@ V0.2
 {
     "name": "项目名称",
     "description": "项目详情",
-    "image": "(可选)封面图片（二进制文件)",
-    "default_image":"(可选)封面图片(相对路径orUrl)",
+    "image": "图片相对路径",
     "address":"详细地址",
     "latitude": "经度(float)",
     "longtitude":"纬度(float)",
@@ -211,19 +203,13 @@ V0.2
 
 * **Error Response:**
 
-  * **Code:** 403 Forbidden <br />
+  * **Code:** 422 Forbidden <br />
     **Content:** `{ error : "Invalid Params" }`
-
-  OR
-
-  * **Code:** 403 Forbidden <br />
-    **Content:** `{ error : "Too Quick" }`
 
   OR
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "No Permission" }`
-
 
 **获取默认封面列表**
 -------------------
@@ -249,3 +235,32 @@ V0.2
   * **Code:** 200 <br/>
     **Content:** `{ images : ["/static/images/img1.ipg"] }`
 
+
+**上传图片**
+-------------------
+
+* **URL**
+
+    /image
+
+* **Method:**
+
+  `POST`
+
+*  **URL Params**
+
+   None
+
+* **Data Params**
+
+    `{ image: "图片文件"}`
+
+* **Success Response:**
+
+  * **Code:** 201 <br/>
+    **Content:** `{ image : "/static/images/img1.ipg" }`
+
+* **Error Response:**
+
+  * **Code:** 422 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
