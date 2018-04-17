@@ -15,13 +15,13 @@
 
 * **URL Params**
 
-    **Require:**
-
-    `code = [String] 通过wx.login 获得的code`
+    None
 
 * **Data Params**
 
-    None
+    **Require:**
+
+    `code = [String] 通过wx.login 获得的code`
 
 * **Success Response:**
 
