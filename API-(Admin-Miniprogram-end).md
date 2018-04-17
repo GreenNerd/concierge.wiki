@@ -14,13 +14,14 @@
 
 * **URL Params**
 
-    **Required:**
- 
-   `tel=[string]`
+    None
 
 * **Data Params**
 
-    None
+   **Required:**
+ 
+   `tel=[string]`
+
 
 * **Success Response:**
 
@@ -52,15 +53,15 @@
 
 * **URL Params**
 
-    **Required:**
+    None
+
+* **Data Params**
+
+   **Required:**
  
    `tel=[string]`
 
    `code=[string]`
-
-* **Data Params**
-
-    None
 
 * **Success Response:**
 
