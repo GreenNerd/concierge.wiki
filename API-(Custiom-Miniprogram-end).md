@@ -73,7 +73,6 @@
     **Content:** 
     ```JSON
     {
-        "count" : 77,
         "projects" : [{
             "id" : 1,
             "cover" : "url",
@@ -176,7 +175,157 @@
 ----------
 **发起预约** 
 -----------
+* **URL**
+
+    /miniproject/reservations
+
+* **Method:**
+
+  `POST`
+
+*  **URL Params**
+
+    None
+
+* **Data Params**
+
+```JSON
+{
+    "code":"短信验证码",
+    "project_id":"项目id",
+    "name":"张三",
+    "tel":"18888888888",
+    "date":"2018-04-17",
+    "time":"09:00-10:00"
+}
+```
+
+* **Success Response:**
+
+  * **Code:** 201 <br/>
+    **Content:** None
+
+* **Error Response:**
+
+  * **Code:** 422 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "Error sms code" }`
+
+  OR
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "ERROR in create reservation" }`
+
+
 **查询预约列表** 
 -----------
+* **URL**
+
+    /miniproject/reservations
+
+* **Method:**
+
+  `GET`
+
+*  **URL Params**
+
+    **Optional:**
+
+    `page = [Interger]`
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 201 <br/>
+    **Content:** 
+    ```JSON
+    {
+        "reservations":[
+            {
+                "id":1,
+                "state" : "success等 见注1",
+                "project_name" : "成华区图书馆",
+                "address" : "天益街高新区",
+                "date" : "2018-03-10",
+                "time" : "09:00-12:00",
+                "name" : "张三",
+                "tel" : "18888888888"
+            }
+        ]
+    }
+    ```
+
+* **Error Response:**
+
+  * **Code:** 422 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
+
+  OR
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "ERROR in create reservation" }`
+
+
 **查询单一预约** 
 -----------
+* **URL**
+
+    /miniproject/reservations/:id
+
+* **Method:**
+
+  `GET`
+
+*  **URL Params**
+
+    None
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 201 <br/>
+    **Content:** 
+    ```JSON
+    {
+        "state" : "success等 见注1",
+        "project_name" : "成华区图书馆",
+        "address" : "天益街高新区",
+        "latitude" : "经度",
+        "longitude" : "纬度",
+        "share_code" : "现在版本还没有",
+        "date" : "2018-03-10",
+        "time" : "09:00-12:00",
+        "name" : "张三",
+        "tel" : "18888888888"
+    }
+    ```
+
+* **Error Response:**
+
+  * **Code:** 422 Forbidden <br />
+    **Content:** `{ error : "Invalid Params" }`
+
+  OR
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
+
+  OR
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "ERROR in create reservation" }`
