@@ -23,13 +23,13 @@ V0.3改动：
 
 * **URL Params**
 
-    **Required:**
- 
-   `tel=[string]`
+    None
 
 * **Data Params**
 
-    None
+    **Required:**
+ 
+   `tel=[string]`
 
 * **Success Response:**
 
@@ -54,15 +54,15 @@ V0.3改动：
 
 * **URL Params**
 
+    None
+
+* **Data Params**
+
     **Required:**
  
    `tel=[string]`
 
    `code=[string]`
-
-* **Data Params**
-
-    None
 
 * **Success Response:**
 
