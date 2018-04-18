@@ -128,7 +128,9 @@
         "latitude" : "经度 Float",
         "longtitude" : "维度 Float",
         "time_state" : "可预约时间，详见下",
-        "time_table" : "目前预约时间表，详见下"
+        "time_table" : "目前预约时间表，详见下",
+        "tmp_name" : "用户上次使用的名字",
+        "tmp_tel" : "用户上次使用的电话号码"
     }
     ```
 
