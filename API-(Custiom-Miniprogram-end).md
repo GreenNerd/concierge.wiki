@@ -270,6 +270,12 @@
 
     `page = [Interger]`
 
+    `search = [String]`
+
+    `type = [String]`
+
+    type为'current','finished','cancelled','refused' 对应四个页面
+
 * **Data Params**
 
     None
