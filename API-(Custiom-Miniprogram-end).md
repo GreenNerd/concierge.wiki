@@ -175,7 +175,6 @@
 
 **预约短信**
 ----------
-
 * **URL**
 
     /miniprogram/project/:id/code
@@ -211,7 +210,7 @@
 -----------
 * **URL**
 
-    /miniproject/reservations
+    /miniprogram/reservations
 
 * **Method:**
 
@@ -259,7 +258,7 @@
 -----------
 * **URL**
 
-    /miniproject/reservations
+    /miniprogram/reservations
 
 * **Method:**
 
@@ -316,7 +315,7 @@
 -----------
 * **URL**
 
-    /miniproject/reservations/:id
+    /miniprogram/reservations/:id
 
 * **Method:**
 
