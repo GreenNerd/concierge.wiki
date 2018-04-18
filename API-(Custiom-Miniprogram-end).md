@@ -173,6 +173,38 @@
 
 **预约短信**
 ----------
+
+* **URL**
+
+    /miniprogram/project/:id/code
+
+* **Method**
+
+    `POST`
+
+* **URL Params**
+
+    **Required:**
+ 
+   `tel=[string]`
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** None
+
+* **Error Response:**
+
+  * **Code:** 400 Forbidden <br />
+    **Content:** `{ error : "Error in sending msg" }`
+
+  * **Code:** 422  <br />
+    **Content:** `{ error : "Invalid Params" }`
+
 **发起预约** 
 -----------
 * **URL**
