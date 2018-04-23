@@ -39,7 +39,7 @@
     **Content:** 
 ```JSON
 {
-    [
+    "reservations":[
       {"id": "预约id",
         "name": "用户名",
         "state": "预约状态",
