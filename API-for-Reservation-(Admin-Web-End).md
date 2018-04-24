@@ -13,10 +13,6 @@
 
 *  **URL Params**
 
-   **Required:**
- 
-   `id=[integer]`
-
    **Optional:**
 
     `page = [integer]`
@@ -39,7 +35,7 @@
     **Content:** 
 ```JSON
 {
-    [
+    "reservations":[
       {"id": "预约id",
         "name": "用户名",
         "state": "预约状态",
@@ -114,7 +110,9 @@
 
 *  **URL Params**
 
-    None
+   **Required:**
+ 
+   `remark=[String]`
 
 * **Data Params**
 
@@ -146,7 +144,9 @@
 
 *  **URL Params**
 
-    None
+   **Required:**
+ 
+   `remark=[String]`
 
 * **Data Params**
 
