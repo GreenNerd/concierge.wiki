@@ -39,7 +39,7 @@
     **Content:** 
 ```JSON
 {
-    "reservations":[
+    [
       {"id": "预约id",
         "name": "用户名",
         "state": "预约状态",
@@ -58,11 +58,6 @@
 }
 ```
 
-```
-# state:
-
-```
-
 * **Error Response:**
 
   * **Code:** 422 Forbidden <br />
@@ -72,6 +67,39 @@
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `{ error : "No Permission" }`
+
+**通过预约**
+--------------
+
+* **URL**
+
+    /projects/:id/reservation/:id/pass
+
+* **Method:**
+
+  `GET`
+
+*  **URL Params**
+
+    None
+
+* **Data Params**
+
+    None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** ""
+
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `{ error : "No Permission" }`
+
+  * **Code:** 403 Forbidden <br />
+    **Content:** `{ error : "No Permission" }`
+
 
 **拒绝预约**
 --------------
