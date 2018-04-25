@@ -69,11 +69,11 @@
 
 * **URL**
 
-    /projects/:id/reservation/:id/pass
+    /projects/:id/reservations/:id/pass
 
 * **Method:**
 
-  `GET`
+  `POST`
 
 *  **URL Params**
 
@@ -85,7 +85,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 201 <br />
     **Content:** ""
 
 * **Error Response:**
@@ -102,11 +102,11 @@
 
 * **URL**
 
-    /projects/:id/reservation/:id/refuse
+    /projects/:id/reservations/:id/refuse
 
 * **Method:**
 
-  `GET`
+  `POST`
 
 *  **URL Params**
 
@@ -120,7 +120,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 201 <br />
     **Content:** ""
 
 * **Error Response:**
@@ -136,11 +136,11 @@
 
 * **URL**
 
-    /projects/:id/reservation/:id/cancel
+    /projects/:id/reservations/:id/cancel
 
 * **Method:**
 
-  `GET`
+  `POST`
 
 *  **URL Params**
 
@@ -154,7 +154,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 201 <br />
     **Content:** ""
 
 * **Error Response:**
@@ -170,11 +170,11 @@
 
 * **URL**
 
-    /projects/:id/reservation/:id/check
+    /projects/:id/reservations/:id/check
 
 * **Method:**
 
-  `GET`
+  `POST`
 
 *  **URL Params**
 
@@ -186,7 +186,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 201 <br />
     **Content:** ""
 
 * **Error Response:**
