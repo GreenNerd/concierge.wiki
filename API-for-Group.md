@@ -84,7 +84,7 @@
 
 * **URL**
 
-    /groups
+    /groups/:id
 
 * **Method**
 
@@ -98,7 +98,6 @@
 
 ```JSON
     {
-      "id":1,
       "name":"图书馆_改名字",
       "projects":[1,2,3]
     }
